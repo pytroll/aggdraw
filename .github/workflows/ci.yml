@@ -43,7 +43,7 @@ jobs:
             cibw_archs: "ARM64"
           - os: macos-15-intel
             cibw_archs: "x86_64"
-          - os: macos-14          # The macos-14 runner is arm64, while up until macos-13 the runners are x86_64.
+          - os: macos-15
             cibw_archs: "arm64"
           - os: "ubuntu-24.04-arm"
             cibw_archs: "aarch64"
