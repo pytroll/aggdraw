@@ -2,8 +2,16 @@
 
 ## Unreleased
 
+## Version 1.5.0
+
+- Migrate to standard Python package directory structure with a C++ extension module
+- Remove broken/unused Dib class
 - Fix incorrect and missing docstrings in the C extension (`help()` output)
 - Declare Pillow as a runtime dependency (`install_requires`)
+- Fix freetype disabling during build
+- Move tests to dedicated "tests" subpackage
+- Adopt ruff for formatting and checks
+- Add Python 3.15 wheels
 
 ## Version 1.4.1
 
