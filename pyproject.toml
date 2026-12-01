@@ -54,8 +54,8 @@ before-build = "yum install -y freetype-devel"
 environment = "AGGDRAW_FREETYPE_ROOT=''"
 
 [tool.cibuildwheel.macos]
-# we use libpng/libfreetype from homebrew which has a current limit of macos 14
-environment = "MACOSX_DEPLOYMENT_TARGET=14"
+# we use libpng/libfreetype from homebrew which has a current limit of macos 15
+environment = "MACOSX_DEPLOYMENT_TARGET=15"
 
 [tool.ruff]
 line-length = 120
